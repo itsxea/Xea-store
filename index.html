@@ -1,210 +1,212 @@
-<!DOCTYPE index.html >
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>XEA STUDIO | Minimal Streetwear</title>
-<link href="https://googleapis.com" rel="stylesheet">
-<style>
-* { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Inter', sans-serif; }
-body { background-color: #0f0f11; color: #ffffff; }
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XEA STUDIO | Minimal Streetwear</title>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Inter', sans-serif; }
+        body { background-color: #0f0f11; color: #ffffff; }
 
-nav {
-position: sticky; top: 0; z-index: 100;
-display: flex; justify-content: space-between; align-items: center;
-padding: 18px 6%; background: rgba(15, 15, 17, 0.9);
-backdrop-filter: blur(12px); border-bottom: 1px solid #26262a;
-}
-.logo { font-size: 22px; font-weight: 800; letter-spacing: 3px; }
-.cart-btn {
-background: #ffffff; color: #0f0f11; border: none;
-padding: 10px 18px; border-radius: 30px; font-weight: 600;
-cursor: pointer; font-size: 13px; transition: 0.2s;
-}
-.cart-btn:hover { background: #d4d4d8; }
+        nav {
+            position: sticky; top: 0; z-index: 100;
+            display: flex; justify-content: space-between; align-items: center;
+            padding: 18px 6%; background: rgba(15, 15, 17, 0.9);
+            backdrop-filter: blur(12px); border-bottom: 1px solid #26262a;
+        }
+        .logo { font-size: 22px; font-weight: 800; letter-spacing: 3px; }
+        .cart-btn {
+            background: #ffffff; color: #0f0f11; border: none;
+            padding: 10px 18px; border-radius: 30px; font-weight: 600;
+            cursor: pointer; font-size: 13px; transition: 0.2s;
+        }
+        .cart-btn:hover { background: #d4d4d8; }
 
-.hero {
-height: 60vh;
-background: linear-gradient(to bottom, rgba(15,15,17,0.3), #0f0f11),
-url('https://unsplash.com') center/cover;
-display: flex; flex-direction: column; justify-content: center; align-items: center;
-text-align: center; padding: 0 20px;
-}
-.hero span {
-background: rgba(255,255,255,0.15); padding: 6px 14px; border-radius: 20px;
-font-size: 11px; letter-spacing: 2px; margin-bottom: 15px; backdrop-filter: blur(5px);
-}
-.hero h1 { font-size: 38px; font-weight: 800; max-width: 600px; line-height: 1.15; margin-bottom: 14px; }
-.hero p { color: #a1a1aa; max-width: 450px; margin-bottom: 24px; font-size: 14px; }
-.shop-btn {
-background: #ffffff; color: #000; text-decoration: none;
-padding: 12px 28px; border-radius: 8px; font-weight: 700; font-size: 13px;
-}
+        .hero {
+            height: 60vh;
+            background: linear-gradient(to bottom, rgba(15,15,17,0.3), #0f0f11),
+                        url('https://unsplash.com') center/cover;
+            display: flex; flex-direction: column; justify-content: center; align-items: center;
+            text-align: center; padding: 0 20px;
+        }
+        .hero span {
+            background: rgba(255,255,255,0.15); padding: 6px 14px; border-radius: 20px;
+            font-size: 11px; letter-spacing: 2px; margin-bottom: 15px; backdrop-filter: blur(5px);
+        }
+        .hero h1 { font-size: 38px; font-weight: 800; max-width: 600px; line-height: 1.15; margin-bottom: 14px; }
+        .hero p { color: #a1a1aa; max-width: 450px; margin-bottom: 24px; font-size: 14px; }
+        .shop-btn {
+            background: #ffffff; color: #000; text-decoration: none;
+            padding: 12px 28px; border-radius: 8px; font-weight: 700; font-size: 13px;
+        }
 
-.section-title { text-align: center; margin: 40px 0 8px; font-size: 24px; font-weight: 800; }
-.section-sub { text-align: center; color: #71717a; font-size: 13px; margin-bottom: 32px; }
-.grid {
-display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-gap: 24px; padding: 0 6% 70px; max-width: 1140px; margin: auto;
-}
-.card {
-background: #18181b; border: 1px solid #27272a; border-radius: 16px;
-overflow: hidden; transition: transform 0.2s, border-color 0.2s;
-}
-.card:hover { transform: translateY(-5px); border-color: #52525b; }
-.card img { width: 100%; height: 290px; object-fit: cover; }
-.card-body { padding: 18px; }
-.tag { font-size: 11px; color: #a1a1aa; text-transform: uppercase; letter-spacing: 1px; }
-.card-body h3 { font-size: 17px; margin: 6px 0 12px; }
+        .section-title { text-align: center; margin: 40px 0 8px; font-size: 24px; font-weight: 800; }
+        .section-sub { text-align: center; color: #71717a; font-size: 13px; margin-bottom: 32px; }
+        .grid {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 24px; padding: 0 6% 70px; max-width: 1140px; margin: auto;
+        }
+        .card {
+            background: #18181b; border: 1px solid #27272a; border-radius: 16px;
+            overflow: hidden; transition: transform 0.2s, border-color 0.2s;
+        }
+        .card:hover { transform: translateY(-5px); border-color: #52525b; }
+        .card img { width: 100%; height: 290px; object-fit: cover; background: #ffffff; }
+        .card-body { padding: 18px; }
+        .tag { font-size: 11px; color: #a1a1aa; text-transform: uppercase; letter-spacing: 1px; }
+        .card-body h3 { font-size: 17px; margin: 6px 0 12px; }
 
-.sizes { display: flex; gap: 8px; margin-bottom: 16px; }
-.size-btn {
-border: 1px solid #3f3f46; background: transparent; color: #d4d4d8;
-width: 32px; height: 32px; border-radius: 8px; font-size: 12px; cursor: pointer;
-}
-.size-btn.active { background: #ffffff; color: #000; border-color: #fff; font-weight: 700; }
+        .sizes { display: flex; gap: 8px; margin-bottom: 16px; }
+        .size-btn {
+            border: 1px solid #3f3f46; background: transparent; color: #d4d4d8;
+            width: 32px; height: 32px; border-radius: 8px; font-size: 12px; cursor: pointer;
+        }
+        .size-btn.active { background: #ffffff; color: #000; border-color: #fff; font-weight: 700; }
 
-.card-footer { display: flex; justify-content: space-between; align-items: center; }
-.price { font-size: 18px; font-weight: 800; }
-.add-btn {
-background: #27272a; color: #fff; border: 1px solid #3f3f46;
-padding: 9px 14px; border-radius: 8px; font-weight: 600; font-size: 12px; cursor: pointer;
-}
-.add-btn:hover { background: #ffffff; color: #000; }
+        .card-footer { display: flex; justify-content: space-between; align-items: center; }
+        .price { font-size: 18px; font-weight: 800; }
+        .add-btn {
+            background: #27272a; color: #fff; border: 1px solid #3f3f46;
+            padding: 9px 14px; border-radius: 8px; font-weight: 600; font-size: 12px; cursor: pointer;
+        }
+        .add-btn:hover { background: #ffffff; color: #000; }
 
-.cart-drawer {
-display: none; position: fixed; top: 0; right: 0; width: 320px; max-width: 90%;
-height: 100vh; background: #18181b; border-left: 1px solid #27272a;
-padding: 24px; z-index: 200; flex-direction: column; justify-content: space-between;
-}
-.cart-drawer.open { display: flex; }
-.cart-header { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #27272a; padding-bottom: 14px; }
-.close-btn { background: none; border: none; color: #fff; font-size: 20px; cursor: pointer; }
-.cart-items { flex: 1; overflow-y: auto; margin: 15px 0; }
-.cart-item { display: flex; justify-content: space-between; padding: 10px 0; border-bottom: 1px solid #27272a; font-size: 13px; }
-.checkout-btn {
-width: 100%; background: #22c55e; color: #000; border: none;
-padding: 13px; border-radius: 8px; font-weight: 800; cursor: pointer; margin-top: 10px;
-}
+        .cart-drawer {
+            display: none; position: fixed; top: 0; right: 0; width: 320px; max-width: 90%;
+            height: 100vh; background: #18181b; border-left: 1px solid #27272a;
+            padding: 24px; z-index: 200; flex-direction: column; justify-content: space-between;
+        }
+        .cart-drawer.open { display: flex; }
+        .cart-header { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #27272a; padding-bottom: 14px; }
+        .close-btn { background: none; border: none; color: #fff; font-size: 20px; cursor: pointer; }
+        .cart-items { flex: 1; overflow-y: auto; margin: 15px 0; }
+        .cart-item { display: flex; justify-content: space-between; padding: 10px 0; border-bottom: 1px solid #27272a; font-size: 13px; }
+        .checkout-btn {
+            width: 100%; background: #22c55e; color: #000; border: none;
+            padding: 13px; border-radius: 8px; font-weight: 800; cursor: pointer; margin-top: 10px;
+        }
 
-footer { text-align: center; padding: 25px; border-top: 1px solid #26262a; font-size: 12px; color: #71717a; }
-</style>
+        footer { text-align: center; padding: 25px; border-top: 1px solid #26262a; font-size: 12px; color: #71717a; }
+    </style>
 </head>
 <body>
 
-<nav>
-<div class="logo">XEA</div>
-<button class="cart-btn" onclick="toggleCart()">Cart (<span id="count">0</span>)</button>
-</nav>
+    <nav>
+        <div class="logo">XEA</div>
+        <button class="cart-btn" onclick="toggleCart()">Cart (<span id="count">0</span>)</button>
+    </nav>
 
-<section class="hero">
-<span>2027 DROP</span>
-<h1>Redefine Street Culture.</h1>
-<p>Limited edition heavyweight pieces engineered for everyday comfort.</p>
-<a href="#collection" class="shop-btn">Explore Drop</a>
-</section>
+    <section class="hero">
+        <span>2027 DROP</span>
+        <h1>Redefine Street Culture.</h1>
+        <p>Limited edition heavyweight pieces engineered for everyday comfort.</p>
+        <a href="#collection" class="shop-btn">Explore Drop</a>
+    </section>
 
-<h2 class="section-title" id="collection">Featured Pieces</h2>
-<p class="section-sub">Select your size and add to cart</p>
+    <h2 class="section-title" id="collection">Featured Pieces</h2>
+    <p class="section-sub">Select your size and add to cart</p>
 
-<div class="grid">
-<div class="card">
-<img src="https://unsplash.com" alt="Hoodie">
-<div class="card-body">
-<div class="tag">Heavyweight Cotton</div>
-<h3>Obsidian Oversized Hoodie</h3>
-<div class="sizes">
-<button class="size-btn active" onclick="selectSize(this)">S</button>
-<button class="size-btn" onclick="selectSize(this)">M</button>
-<button class="size-btn" onclick="selectSize(this)">L</button>
-<button class="size-btn" onclick="selectSize(this)">XL</button>
-</div>
-<div class="card-footer">
-<div class="price">€65</div>
-<button class="add-btn" onclick="addToCart('Obsidian Hoodie', 65, this)">+ Add to Cart</button>
-</div>
-</div>
-</div>
+    <div class="grid">
+        <div class="card">
+            <img src="Hoodie.jpg" alt="Hoodie">
+            <div class="card-body">
+                <div class="tag">Heavyweight Cotton</div>
+                <h3>Obsidian Oversized Hoodie</h3>
+                <div class="sizes">
+                    <button class="size-btn active" onclick="selectSize(this)">S</button>
+                    <button class="size-btn" onclick="selectSize(this)">M</button>
+                    <button class="size-btn" onclick="selectSize(this)">L</button>
+                    <button class="size-btn" onclick="selectSize(this)">XL</button>
+                </div>
+                <div class="card-footer">
+                    <div class="price">€65</div>
+                    <button class="add-btn" onclick="addToCart('Obsidian Hoodie', 65, this)">+ Add to Cart</button>
+                </div>
+            </div>
+        </div>
 
-<div class="card">
-<img src="https://unsplash.com" alt="Jacket">
-<div class="card-body">
-<div class="tag">Outerwear</div>
-<h3>Vintage Studio Jacket</h3>
-<div class="sizes">
-<button class="size-btn" onclick="selectSize(this)">S</button>
-<button class="size-btn active" onclick="selectSize(this)">M</button>
-<button class="size-btn" onclick="selectSize(this)">L</button>
-</div>
-<div class="card-footer">
-<div class="price">€95</div>
-<button class="add-btn" onclick="addToCart('Vintage Jacket', 95, this)">+ Add to Cart</button>
-</div>
-</div>
-</div>
+        <div class="card">
+            <img src="Jacket.jpg" alt="Jacket">
+            <div class="card-body">
+                <div class="tag">Outerwear</div>
+                <h3>Vintage Studio Jacket</h3>
+                <div class="sizes">
+                    <button class="size-btn" onclick="selectSize(this)">S</button>
+                    <button class="size-btn active" onclick="selectSize(this)">M</button>
+                    <button class="size-btn" onclick="selectSize(this)">L</button>
+                </div>
+                <div class="card-footer">
+                    <div class="price">€95</div>
+                    <button class="add-btn" onclick="addToCart('Vintage Jacket', 95, this)">+ Add to Cart</button>
+                </div>
+            </div>
+        </div>
 
-<div class="card">
-<img src="https://unsplash.com" alt="Tee">
-<div class="card-body">
-<div class="tag">Essentials</div>
-<h3>Boxy Fit Graphic Tee</h3>
-<div class="sizes">
-<button class="size-btn active" onclick="selectSize(this)">S</button>
-<button class="size-btn" onclick="selectSize(this)">M</button>
-<button class="size-btn" onclick="selectSize(this)">L</button>
-<button class="size-btn" onclick="selectSize(this)">XL</button>
-</div>
-<div class="card-footer">
-<div class="price">€35</div>
-<button class="add-btn" onclick="addToCart('Boxy Fit Tee', 35, this)">+ Add to Cart</button>
-</div>
-</div>
-</div>
-</div>
+        <div class="card">
+            <img src="Tee.jpg" alt="Tee">
+            <div class="card-body">
+                <div class="tag">Essentials</div>
+                <h3>Boxy Fit Graphic Tee</h3>
+                <div class="sizes">
+                    <button class="size-btn active" onclick="selectSize(this)">S</button>
+                    <button class="size-btn" onclick="selectSize(this)">M</button>
+                    <button class="size-btn" onclick="selectSize(this)">L</button>
+                    <button class="size-btn" onclick="selectSize(this)">XL</button>
+                </div>
+                <div class="card-footer">
+                    <div class="price">€35</div>
+                    <button class="add-btn" onclick="addToCart('Boxy Fit Tee', 35, this)">+ Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </div>
 
-<footer>
-© 2027 XEA Studio. Web Development Portfolio Project.
-</footer>
+    <footer>
+        © 2027 XEA Studio. Web Development Portfolio Project.
+    </footer>
 
-<div class="cart-drawer" id="cartDrawer">
-<div>
-<div class="cart-header">
-<h3>Your Cart</h3>
-<button class="close-btn" onclick="toggleCart()">✕</button>
-</div>
-<div class="cart-items" id="cartItems">Your cart is empty.</div>
-</div>
-<div>
-<div style="display:flex; justify-content:space-between; font-weight:800; font-size:16px;">
-<span>Total:</span>
-<span id="totalPrice">€0</span>
-</div>
-<button class="checkout-btn" onclick="demoCheckout()">Complete Demo Order</button>
-</div>
-</div>
+    <div class="cart-drawer" id="cartDrawer">
+        <div>
+            <div class="cart-header">
+                <h3>Your Cart</h3>
+                <button class="close-btn" onclick="toggleCart()">✕</button>
+            </div>
+            <div class="cart-items" id="cartItems">Your cart is empty.</div>
+        </div>
+        <div>
+            <div style="display:flex; justify-content:space-between; font-weight:800; font-size:16px;">
+                <span>Total:</span>
+                <span id="totalPrice">€0</span>
+            </div>
+            <button class="checkout-btn" onclick="demoCheckout()">Complete Demo Order</button>
+        </div>
+    </div>
 
-<script>
-let cart = [];
+    <script>
+        let cart = [];
 
-function selectSize(btn) {
-btn.parentElement.querySelectorAll('.size-btn').forEach(b => b.classList.remove('active'));
-btn.classList.add('active');
-}
+        function selectSize(btn) {
+            btn.parentElement.querySelectorAll('.size-btn').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+        }
 
-function addToCart(name, price, btn) {
-let size = btn.closest('.card-body').querySelector('.size-btn.active').innerText;
-cart.push({ name, size, price });
-updateCart();
-btn.innerText = "Added ✓";
-setTimeout(() => { btn.innerText = "+ Add to Cart"; }, 900);
-}
+        function addToCart(name, price, btn) {
+            let size = btn.closest('.card-body').querySelector('.size-btn.active').innerText;
+            cart.push({ name, size, price });
+            updateCart();
+            btn.innerText = "Added ✓";
+            setTimeout(() => { btn.innerText = "+ Add to Cart"; }, 900);
+        }
 
-function updateCart() {
-document.getElementById('count').innerText = cart.length;
-let list = document.getElementById('cartItems');
-let total = 0;
-if (cart.length === 0) {
-list.innerHTML = "Your cart is empty.";
-} else {
-list.innerHTML = "";
-cart.forEach(item => {
+        function updateCart() {
+            document.getElementById('count').innerText = cart.length;
+            let list = document.getElementById('cartItems');
+            let total = 0;
+            if (cart.length === 0) {
+                list.innerHTML = "Your cart is empty.";
+            } else {
+                list.innerHTML = "";
+                cart.forEach(item => {
+                    total += item.price;
+
